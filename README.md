@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="https://portfolio-srd.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-FF6B9A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://saraduque.dev"><img src="https://img.shields.io/badge/PORTFOLIO-FF6B9A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/sara-duque-desarrolladora-frontend/"><img src="https://img.shields.io/badge/LINKEDIN-00C2A8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:luciaduque248@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FFD166?style=for-the-badge&logo=gmail&logoColor=1F2937" alt="Email" /></a>
 <a href="https://github.com/luciaduque248"><img src="https://img.shields.io/badge/GITHUB-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -125,7 +125,7 @@ Plataforma para gestionar el progreso académico de Ingeniería Electrónica y T
 
 ### 💼 Portfolio SRD
 Mi portafolio profesional, donde reúno proyectos de desarrollo, UX/UI y producto.  
-[🌐 Ver portfolio](https://portfolio-srd.vercel.app) · [💻 Ver código](https://github.com/luciaduque248/PortfolioSRD)
+[🌐 Ver portfolio](https://saraduque.dev) · [💻 Ver código](https://github.com/luciaduque248/PortfolioSRD)
 
 ---
 
@@ -207,7 +207,7 @@ Mi portafolio profesional, donde reúno proyectos de desarrollo, UX/UI y product
 
 <br/>
 
-<a href="https://portfolio-srd.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-FF6B9A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://saraduque.dev"><img src="https://img.shields.io/badge/PORTFOLIO-FF6B9A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/sara-duque-desarrolladora-frontend/"><img src="https://img.shields.io/badge/LINKEDIN-00C2A8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:luciaduque248@gmail.com"><img src="https://img.shields.io/badge/ESCR%C3%8DBEME-FFD166?style=for-the-badge&logo=gmail&logoColor=1F2937" alt="Email" /></a>
 
